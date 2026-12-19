@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thread & Trend</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#" aria-label="Thread and Trend home">Thread<span>&</span>Trend</a>
+
+    <nav aria-label="Product categories">
+      <button class="category active" data-category="All">All</button>
+      <button class="category" data-category="Women">Women</button>
+      <button class="category" data-category="Men">Men</button>
+      <button class="category" data-category="Kids">Kids</button>
+    </nav>
+
+    <button id="cart-button" class="cart-button">Cart (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUR EVERYDAY STYLE</p>
+      <h1>Find your<br>next favorite.</h1>
+      <p>Fresh looks for everyone, all in one place.</p>
+      <a class="shop-link" href="#products">Shop the collection ↓</a>
+    </section>
+
+    <section id="products" class="catalog">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE COLLECTION</p>
+          <h2 id="collection-title">Shop all</h2>
+        </div>
+        <label class="search-label">
+          <span class="sr-only">Search products</span>
+          <input id="search" type="search" placeholder="Search styles…">
+        </label>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <section class="about">
+      <p class="eyebrow">A LITTLE ABOUT US</p>
+      <h2>Style should feel like you.</h2>
+      <p>Thread & Trend is a student project fashion store concept. Browse the collection and try the demo checkout.</p>
+    </section>
+
+    <footer>© 2026 Thread & Trend · College project demo</footer>
+  </main>
+
+  <dialog id="checkout-dialog">
+    <form id="checkout-form">
+      <button type="button" class="close-button" id="close-dialog" aria-label="Close">×</button>
+      <p class="eyebrow">DEMO CHECKOUT</p>
+      <h2>Your order</h2>
+      <div id="order-summary"></div>
+      <label>Your name<input name="name" required placeholder="Name for the demo order"></label>
+      <label>Email<input name="email" type="email" required placeholder="you@example.com"></label>
+      <p class="demo-note">Demo only. No payment is collected. Do not enter card details.</p>
+      <button class="checkout-button" type="submit">Place demo order</button>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
